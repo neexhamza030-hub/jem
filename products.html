@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JEM Protein | Products</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>JEM Protein</h1>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">
+<i class="fa-solid fa-cart-shopping"></i>
+Cart
+</a>
+
+<a href="login.html" class="admin-btn">
+Admin
+</a>
+
+</nav>
+
+</header>
+
+<section class="products-header">
+
+<h1>Our Products</h1>
+
+<p>Choose your favorite supplements.</p>
+
+</section>
+
+<section class="products-grid" id="productsContainer">
+
+<!-- Product 1 -->
+
+<div class="product-card">
+
+<img src="images/Whey Protein.jpg" alt="Whey Protein">
+
+<h2>Whey Protein</h2>
+
+<p class="price">$49.99</p>
+
+<p>
+High-quality whey protein for muscle growth.
+</p>
+
+<button onclick="addToCart(
+'Whey Protein',
+49.99,
+'images/whey.jpg'
+)">
+Add To Cart
+</button>
+
+</div>
+
+<!-- Product 2 -->
+
+<div class="product-card">
+
+<img src="images/creatine.png" alt="Creatine">
+
+<h2>Creatine</h2>
+
+<p class="price">$24.99</p>
+
+<p>
+Increase strength and performance.
+</p>
+
+<button onclick="addToCart(
+'Creatine',
+24.99,
+'images/creatine.jpg'
+)">
+Add To Cart
+</button>
+
+</div>
+
+<!-- Product 3 -->
+
+<div class="product-card">
+
+<img src="images/preworkout.png" alt="preworkout">
+
+<h2>Pre Workout</h2>
+
+<p class="price">$34.99</p>
+
+<p>
+Maximum energy before training.
+</p>
+
+<button onclick="addToCart(
+'Pre Workout',
+34.99,
+'images/preworkout.jpg'
+)">
+Add To Cart
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 JEM Protein</p>
+
+</footer>
+
+<script src="js/cart.js"></script>
+
+</body>
+</html>
